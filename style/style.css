@@ -22,11 +22,16 @@ body {
 
 .header {
   position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
   padding-top: 80px;
 }
 
 .header__list {
   display: flex;
+  margin: 0;
+  padding: 0;
   list-style-type: none;
   gap: 50px;
 }
@@ -44,4 +49,9 @@ body {
 
 .header__link.header__link--active {
   font-weight: 500;
+}
+
+.hero {
+  padding-top: 260px;
+  padding-bottom: 140px;
 }
