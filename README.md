@@ -27,4 +27,4 @@ Testing was done in 2 browsers:
 The testing shows that:
 
 - All parts of the mockup are displayed
-- Video can't be played because of the 153 error
+- Video can be played
