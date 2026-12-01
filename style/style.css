@@ -212,7 +212,18 @@ body {
   padding-right: 2px;
 }
 
+@media (min-width: 1200px) {
+  .container {
+    width: 95%;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+}
 @media (max-width: 320px) {
   .container {
+    width: 100%;
   }
 }
