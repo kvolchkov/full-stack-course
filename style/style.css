@@ -66,18 +66,23 @@ body {
 
 .hero__title {
   color: var(--text-dark-color);
-  padding-bottom: 65px;
   font-size: 48px;
 }
 
 .hero__description {
   max-width: 540px;
   height: 75px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 2px;
+  padding-right: 2px;
 }
 
 .button {
   width: 225px;
   height: 65px;
+  margin-left: 2px;
+  margin-right: 2px;
   background-color: var(--accent-color);
   border: none;
   color: #fff;
@@ -89,8 +94,8 @@ body {
 
 .about {
   background-color: #fff;
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: 50px;
+  padding-bottom: 50px;
   text-align: center;
 }
 
@@ -98,18 +103,19 @@ body {
   color: var(--text-dark-color);
   font-size: 32px;
   text-transform: capitalize;
-  padding-bottom: 50px;
 }
 
 .about__description {
   max-width: 540px;
   margin: 0 auto;
+  padding-left: 2px;
+  padding-right: 2px;
 }
 
 .projects {
   background-color: var(--accent-color);
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: 50px;
+  padding-bottom: 50px;
   color: #fff;
 }
 
@@ -117,6 +123,8 @@ body {
   list-style: none;
   display: grid;
   padding: 0px;
+  margin-left: 2px;
+  margin-right: 2px;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
 }
 
@@ -144,15 +152,14 @@ body {
 }
 
 .work {
-  padding-bottom: 100px;
+  padding-top: 50px;
+  padding-bottom: 50px;
   text-align: center;
 }
 
 .work__title {
   color: var(--text-dark-color);
   font-size: 32px;
-  padding-top: 100px;
-  padding-bottom: 50px;
   text-transform: capitalize;
 }
 
@@ -160,6 +167,8 @@ body {
   max-width: 540px;
   font-size: 16px;
   margin: 0 auto;
+  padding-left: 2px;
+  padding-right: 2px;
   padding-bottom: 50px;
 }
 
@@ -194,10 +203,14 @@ body {
 
 .footer__title {
   font-size: 21px;
+  padding-left: 2px;
+  padding-right: 2px;
 }
 
 .footer__copyright {
   font-size: 13px;
+  padding-left: 2px;
+  padding-right: 2px;
 }
 
 @media (max-width: 320px) {
