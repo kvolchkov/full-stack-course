@@ -221,6 +221,9 @@ body {
   .container {
     width: 95%;
   }
+  .work__video {
+    max-width: 100%;
+  }
 }
 @media (max-width: 320px) {
   .container {
@@ -228,5 +231,8 @@ body {
   }
   .hero__title {
     font-size: clamp(25px, 32px, 48px);
+  }
+  .work__video {
+    max-width: 100%;
   }
 }
