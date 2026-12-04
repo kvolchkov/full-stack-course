@@ -11,6 +11,7 @@
   <body>
     <header class="header container">
       <nav class="header__nav">
+        <input type="checkbox" id="nav-toggle" class="visually__hidden" />
         <ul class="header__list">
           <li class="header__item">
             <a class="header__link header__link--active" href="#">Home</a>
@@ -28,6 +29,9 @@
             <a class="header__link" href="#">Contacts</a>
           </li>
         </ul>
+        <label class="menu__toggle" for="nav-toggle"
+          ><span></span><span></span><span></span
+        ></label>
       </nav>
     </header>
     <main class="main">
