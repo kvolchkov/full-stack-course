@@ -13,13 +13,13 @@
   text-align: center;
   cursor: pointer;
   transition: background-color 0.3s ease;
-}
 
-.button:hover {
-  background-color: #2a3e5a;
-}
+  &:hover {
+    background-color: #2a3e5a;
+  }
 
-.button:focus-visible {
-  outline: 2px solid vars.$accent-color;
-  outline-offset: 2px;
+  &:focus-visible {
+    outline: 2px solid vars.$accent-color;
+    outline-offset: 2px;
+  }
 }

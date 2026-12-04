@@ -16,23 +16,23 @@
   .header {
     padding-top: 50px;
     position: relative;
-  }
 
-  .header__nav {
-    position: relative;
-  }
+    &__nav {
+      position: relative;
+    }
 
-  .header__list {
-    position: absolute;
-    top: -250vh;
-    left: 0;
-    width: 100%;
-    box-sizing: border-box;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding-top: 50px;
-    padding-bottom: 50px;
+    &__list {
+      position: absolute;
+      top: -250vh;
+      left: 0;
+      width: 100%;
+      box-sizing: border-box;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
   }
 
   .menu__toggle {

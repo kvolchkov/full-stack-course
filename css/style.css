@@ -354,11 +354,9 @@ body {
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
-
 .button:hover {
   background-color: #2a3e5a;
 }
-
 .button:focus-visible {
   outline: 2px solid #34547a;
   outline-offset: 2px;
@@ -372,11 +370,6 @@ body {
   padding-bottom: 50px;
   box-sizing: border-box;
 }
-
-.menu__toggle {
-  display: none;
-}
-
 .header__list {
   display: flex;
   flex-wrap: wrap;
@@ -385,37 +378,35 @@ body {
   list-style-type: none;
   gap: 50px;
 }
-
 .header__link {
   letter-spacing: 1.6px;
   text-transform: uppercase;
   text-decoration: none;
   color: #34547a;
 }
-
 .header__link:hover {
   text-decoration: underline;
 }
-
 .header__link:focus-visible {
   outline: 2px solid #34547a;
   outline-offset: 2px;
 }
-
-.header__link.header__link--active {
+.header__link--active {
   font-weight: 500;
+}
+
+.menu__toggle {
+  display: none;
 }
 
 .hero {
   padding-top: 260px;
   padding-bottom: 140px;
 }
-
 .hero__title {
   color: #000;
   font-size: 48px;
 }
-
 .hero__description {
   max-width: 540px;
   height: 75px;
@@ -430,13 +421,11 @@ body {
   padding-bottom: 50px;
   text-align: center;
 }
-
 .work__title {
   color: #000;
   font-size: 32px;
   text-transform: capitalize;
 }
-
 .work__description {
   max-width: 540px;
   font-size: 16px;
@@ -445,7 +434,6 @@ body {
   padding-right: 2px;
   padding-bottom: 50px;
 }
-
 .work__video {
   width: 100%;
   aspect-ratio: 16/9;
@@ -453,13 +441,11 @@ body {
   border: 0;
   display: block;
 }
-
 .work__shade {
   max-width: 1100px;
   position: relative;
   display: block;
 }
-
 .work__shade::after {
   position: absolute;
   inset: 0;
@@ -474,13 +460,11 @@ body {
   padding-bottom: 50px;
   text-align: center;
 }
-
 .about__title {
   color: #000;
   font-size: 32px;
   text-transform: capitalize;
 }
-
 .about__description {
   max-width: 540px;
   margin: 0 auto;
@@ -494,7 +478,6 @@ body {
   padding-bottom: 50px;
   color: #fff;
 }
-
 .projects__list {
   list-style: none;
   display: grid;
@@ -503,7 +486,6 @@ body {
   margin-right: 2px;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
 }
-
 .projects__item {
   height: 50px;
   width: 140px;
@@ -512,16 +494,13 @@ body {
   padding-bottom: 20px;
   align-items: center;
 }
-
 .projects__image {
   grid-row: 1/span 2;
   max-width: 100%;
 }
-
 .projects__count {
   font-size: 21px;
 }
-
 .projects__name {
   font-size: 16px;
   font-weight: 400;
@@ -534,13 +513,11 @@ body {
   background-color: #34547a;
   color: #fff;
 }
-
 .footer__title {
   font-size: 21px;
   padding-left: 2px;
   padding-right: 2px;
 }
-
 .footer__copyright {
   font-size: 13px;
   padding-left: 2px;

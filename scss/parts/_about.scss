@@ -5,17 +5,17 @@
   padding-top: 50px;
   padding-bottom: 50px;
   text-align: center;
-}
 
-.about__title {
-  color: vars.$text-dark-color;
-  font-size: 32px;
-  text-transform: capitalize;
-}
+  &__title {
+    color: vars.$text-dark-color;
+    font-size: 32px;
+    text-transform: capitalize;
+  }
 
-.about__description {
-  max-width: 540px;
-  margin: 0 auto;
-  padding-left: 2px;
-  padding-right: 2px;
+  &__description {
+    max-width: 540px;
+    margin: 0 auto;
+    padding-left: 2px;
+    padding-right: 2px;
+  }
 }
