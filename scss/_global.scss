@@ -1,3 +1,5 @@
+@use 'vars' as vars;
+
 @font-face {
   font-family: 'Roboto';
   src: url('../fonts/Roboto-Regular.woff2') format('woff2');
@@ -6,8 +8,8 @@
 
 body {
   font-family: 'Roboto', sans-serif;
-  background: var(--background-color);
-  color: var(--text-color);
+  background: vars.$background-color;
+  color: vars.$text-color;
 }
 
 .container {

@@ -311,12 +311,6 @@ template {
 
 :root {
   --font-family: 'Roboto', sans-serif;
-  --letter-spacing: 1.6px;
-  --line-height: 1.64px;
-  --accent-color: #34547a;
-  --background-color: #eeeff1;
-  --text-color: #727272;
-  --text-dark-color: #000;
 }
 
 @font-face {
@@ -326,8 +320,8 @@ template {
 }
 body {
   font-family: "Roboto", sans-serif;
-  background: var(--background-color);
-  color: var(--text-color);
+  background: #eeeff1;
+  color: #727272;
 }
 
 .container {
@@ -351,10 +345,10 @@ body {
   height: 65px;
   margin-left: 2px;
   margin-right: 2px;
-  background-color: var(--accent-color);
+  background-color: #34547a;
   border: none;
   color: #fff;
-  letter-spacing: var(--letter-spacing);
+  letter-spacing: 1.6px;
   text-transform: uppercase;
   text-align: center;
   cursor: pointer;
@@ -366,7 +360,7 @@ body {
 }
 
 .button:focus-visible {
-  outline: 2px solid var(--accent-color);
+  outline: 2px solid #34547a;
   outline-offset: 2px;
 }
 
@@ -393,10 +387,10 @@ body {
 }
 
 .header__link {
-  letter-spacing: var(--letter-spacing);
+  letter-spacing: 1.6px;
   text-transform: uppercase;
   text-decoration: none;
-  color: var(--accent-color);
+  color: #34547a;
 }
 
 .header__link:hover {
@@ -404,7 +398,7 @@ body {
 }
 
 .header__link:focus-visible {
-  outline: 2px solid var(--accent-color);
+  outline: 2px solid #34547a;
   outline-offset: 2px;
 }
 
@@ -418,7 +412,7 @@ body {
 }
 
 .hero__title {
-  color: var(--text-dark-color);
+  color: #000;
   font-size: 48px;
 }
 
@@ -438,7 +432,7 @@ body {
 }
 
 .work__title {
-  color: var(--text-dark-color);
+  color: #000;
   font-size: 32px;
   text-transform: capitalize;
 }
@@ -482,7 +476,7 @@ body {
 }
 
 .about__title {
-  color: var(--text-dark-color);
+  color: #000;
   font-size: 32px;
   text-transform: capitalize;
 }
@@ -495,7 +489,7 @@ body {
 }
 
 .projects {
-  background-color: var(--accent-color);
+  background-color: #34547a;
   padding-top: 50px;
   padding-bottom: 50px;
   color: #fff;
@@ -537,7 +531,7 @@ body {
 .footer {
   padding-top: 50px;
   padding-bottom: 50px;
-  background-color: var(--accent-color);
+  background-color: #34547a;
   color: #fff;
 }
 
@@ -602,7 +596,7 @@ body {
     width: 20px;
     height: 2px;
     margin: 4px auto;
-    background-color: var(--text-dark-color);
+    background-color: #000;
   }
   #nav-toggle:checked ~ .header__list {
     top: 0;

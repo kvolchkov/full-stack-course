@@ -1,12 +1,14 @@
+@use '../vars' as vars;
+
 .button {
   width: 225px;
   height: 65px;
   margin-left: 2px;
   margin-right: 2px;
-  background-color: var(--accent-color);
+  background-color: vars.$accent-color;
   border: none;
   color: #fff;
-  letter-spacing: var(--letter-spacing);
+  letter-spacing: vars.$letter-spacing;
   text-transform: uppercase;
   text-align: center;
   cursor: pointer;
@@ -18,6 +20,6 @@
 }
 
 .button:focus-visible {
-  outline: 2px solid var(--accent-color);
+  outline: 2px solid vars.$accent-color;
   outline-offset: 2px;
 }

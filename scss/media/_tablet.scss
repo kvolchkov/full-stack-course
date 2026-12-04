@@ -1,3 +1,5 @@
+@use '../vars' as vars;
+
 @media (min-width: 1200px) {
   .container {
     width: 95%;
@@ -44,7 +46,7 @@
     width: 20px;
     height: 2px;
     margin: 4px auto;
-    background-color: var(--text-dark-color);
+    background-color: vars.$text-dark-color;
   }
 
   #nav-toggle:checked ~ .header__list {
