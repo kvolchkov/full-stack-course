@@ -1,8 +1,8 @@
-# Home-Work 9
+# Home-Work 10
 
 ## Goal:
 
-Flex box and Grid
+Adaptive web page
 
 ## Technologies used:
 
@@ -15,7 +15,14 @@ To open the website, open the link [https://kvolchkov.github.io/full-stack-cours
 
 ## Details
 
-- Created a webpage layout based on the [Figma mockup](https://www.figma.com/design/yyksOk6w9lO6dBXb7FM5yC/Simple-Site-UK-EN--Copy-?node-id=0-1&p=f&t=mDmEmx1fsGAisyTz-0)
+- Adjusted web page for 3 additional screen resolutions:
+  - 320 px;
+  - 768 px;
+  - 1200 px;
+- Used the `@media` rules
+- Adjusted the grid element with formulas to adapt to the screen resolution
+- Added `transition`
+- Adjusted `menu` to a mobile view
 
 ## Testing
 
