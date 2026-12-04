@@ -70,6 +70,11 @@ body {
   text-decoration: underline;
 }
 
+.header__link:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
 .header__link.header__link--active {
   font-weight: 500;
 }
@@ -110,6 +115,11 @@ body {
 
 .button:hover {
   background-color: #2a3e5a;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
 }
 
 .about {
@@ -159,6 +169,7 @@ body {
 
 .projects__image {
   grid-row: 1 / span 2;
+  max-width: 100%;
 }
 
 .projects__count {
