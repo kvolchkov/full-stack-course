@@ -1,9 +1,9 @@
 @use '../vars' as vars;
+@use '../mixins/padding' as padding;
 
 .about {
   background-color: #fff;
-  padding-top: 50px;
-  padding-bottom: 50px;
+  @include padding.equal-paddings(50px);
   text-align: center;
 
   &__title {

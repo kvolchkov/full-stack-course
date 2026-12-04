@@ -1,8 +1,7 @@
 @use '../vars' as vars;
-
+@use '../mixins/padding' as padding;
 .footer {
-  padding-top: 50px;
-  padding-bottom: 50px;
+  @include padding.equal-paddings(50px);
   background-color: vars.$accent-color;
   color: #fff;
 

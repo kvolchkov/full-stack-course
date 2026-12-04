@@ -1,4 +1,5 @@
 @use '../vars' as vars;
+@use '../mixins/padding' as padding;
 
 .hero {
   padding-top: 260px;
@@ -12,8 +13,7 @@
   &__description {
     max-width: 540px;
     height: 75px;
-    padding-top: 50px;
-    padding-bottom: 50px;
+    @include padding.equal-paddings(50px);
     padding-left: 2px;
     padding-right: 2px;
   }

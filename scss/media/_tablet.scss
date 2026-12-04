@@ -1,4 +1,5 @@
 @use '../vars' as vars;
+@use '../mixins/padding' as padding;
 
 @media (min-width: 1200px) {
   .container {
@@ -30,8 +31,7 @@
       flex-direction: column;
       align-items: center;
       gap: 20px;
-      padding-top: 50px;
-      padding-bottom: 50px;
+      @include padding.equal-paddings(50px);
     }
   }
 

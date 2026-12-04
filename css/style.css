@@ -365,7 +365,6 @@ body {
 .header {
   position: absolute;
   top: 0;
-  padding-top: 80px;
   padding-top: 50px;
   padding-bottom: 50px;
   box-sizing: border-box;
