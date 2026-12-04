@@ -1,0 +1,18 @@
+.hero {
+  padding-top: 260px;
+  padding-bottom: 140px;
+}
+
+.hero__title {
+  color: var(--text-dark-color);
+  font-size: 48px;
+}
+
+.hero__description {
+  max-width: 540px;
+  height: 75px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 2px;
+  padding-right: 2px;
+}

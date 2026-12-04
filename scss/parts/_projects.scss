@@ -1,0 +1,39 @@
+.projects {
+  background-color: var(--accent-color);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  color: #fff;
+}
+
+.projects__list {
+  list-style: none;
+  display: grid;
+  padding: 0px;
+  margin-left: 2px;
+  margin-right: 2px;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+
+.projects__item {
+  height: 50px;
+  width: 140px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-bottom: 20px;
+  align-items: center;
+}
+
+.projects__image {
+  grid-row: 1 / span 2;
+  max-width: 100%;
+}
+
+.projects__count {
+  font-size: 21px;
+}
+
+.projects__name {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0px;
+}
