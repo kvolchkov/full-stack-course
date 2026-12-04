@@ -1,0 +1,8 @@
+@media (max-width: 320px) {
+  .container {
+    width: 100%;
+  }
+  .hero__title {
+    font-size: clamp(25px, 32px, 48px);
+  }
+}

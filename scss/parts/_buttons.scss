@@ -1,0 +1,25 @@
+@use '../vars' as vars;
+
+.button {
+  width: 225px;
+  height: 65px;
+  margin-left: 2px;
+  margin-right: 2px;
+  background-color: vars.$accent-color;
+  border: none;
+  color: #fff;
+  letter-spacing: vars.$letter-spacing;
+  text-transform: uppercase;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #2a3e5a;
+  }
+
+  &:focus-visible {
+    outline: 2px solid vars.$accent-color;
+    outline-offset: 2px;
+  }
+}

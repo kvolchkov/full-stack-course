@@ -1,4 +1,4 @@
-# Home-Work 10
+# Home-Work 11
 
 ## Goal:
 
@@ -8,6 +8,7 @@ Adaptive web page
 
 - html
 - css
+- scss
 
 ## Open the website
 
@@ -15,14 +16,12 @@ To open the website, open the link [https://kvolchkov.github.io/full-stack-cours
 
 ## Details
 
-- Adjusted web page for 3 additional screen resolutions:
-  - 320 px;
-  - 768 px;
-  - 1200 px;
-- Used the `@media` rules
-- Adjusted the grid element with formulas to adapt to the screen resolution
-- Added `transition`
-- Adjusted `menu` to a mobile view
+- Used Sass preprocessor
+- Decomposed styles into different files
+- Added `@use`
+- Implemented scss variables
+- Used the `&` for nesting
+- Used mixin for padding
 
 ## Testing
 
@@ -33,5 +32,4 @@ Testing was done in 2 browsers:
 
 The testing shows that:
 
-- All parts of the mockup are displayed
-- Video can be played
+- Desings work as expected after major changes

@@ -1,0 +1,4 @@
+@mixin equal-paddings($padding) {
+  padding-top: $padding;
+  padding-bottom: $padding;
+}
