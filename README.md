@@ -1,35 +1,17 @@
-# Home-Work 11
+# Home-Work 13
 
 ## Goal:
 
-Adaptive web page
+JavaScript, variables
 
 ## Technologies used:
 
-- html
-- css
-- scss
+- JavaScript
 
-## Open the website
+## Run the script
 
-To open the website, open the link [https://kvolchkov.github.io/full-stack-course/](https://kvolchkov.github.io/full-stack-course/)
+To run the script, use the following command:
 
-## Details
-
-- Used Sass preprocessor
-- Decomposed styles into different files
-- Added `@use`
-- Implemented scss variables
-- Used the `&` for nesting
-- Used mixin for padding
-
-## Testing
-
-Testing was done in 2 browsers:
-
-- Chrome
-- Safari
-
-The testing shows that:
-
-- Desings work as expected after major changes
+```bash
+node js/main.js
+```
