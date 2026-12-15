@@ -45,9 +45,9 @@ console.log(`Pi type is: ${piShortenedTypeIs}`);
 
 // #########################################################################
 // Part 4
-let notANumber = '128';
-let isANumber = isNaN(notANumber);
-console.log(`Is ${notANumber} a number? ${isANumber}`);
+let notANumber = Number('not a number');
+console.log(`Value: ${notANumber}`);
+console.log(`Is NaN: ${Number.isNaN(notANumber)}`);
 
 let number = 256;
 let bigNumber = BigInt('1234567890123456789012345678901234567890');
