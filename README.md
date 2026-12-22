@@ -30,7 +30,7 @@ The `||` is logical `OR`. The `??` is logical nullish coalescing.
 
 In the first example, `0 || 10` the outcome is 10. The `||` checks first and second variables for `truthy` and `falsy` and returns the `truthy` value. `0` is considered as `falsy` because it is logical `FALSE` value, and `10` is considered as `truthy`.
 
-In the second example, `0 ?? 10` the outcome is 0. The `??` considers the `0` as existing `truthy` value. Consequently, `??` returns the first value from these two.
+In the second example, `0 ?? 10` the outcome is 0. The `??` considers the `0` as existing `falsy` value. Consequently, `??` returns the first value from these two. It does not return the second value because the first one is not `null` or `undefined`.
 
 ## Outcome:
 
