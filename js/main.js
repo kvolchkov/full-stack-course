@@ -14,14 +14,21 @@ const userObj = {
     return this.firstName + ' ' + this.lastName;
   },
 };
+console.log(
+  'Завдання 1. Створити userObj з полями firstName, lastName та age.'
+);
 console.log(userObj);
+console.log('==========');
 
 /*
  * Завдання 2. Додати userObj.fullName(), що повертає ім'я та прізвище через пробіл.
  * Очікувано: userObj.fullName() === 'John Smith'
  */
-
+console.log(
+  "Завдання 2. Додати userObj.fullName(), що повертає ім'я та прізвище через пробіл."
+);
 console.log(userObj.fullName());
+console.log('==========');
 
 /*
  * Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.
@@ -31,9 +38,12 @@ console.log(userObj.fullName());
 function defUpperStr(str = 'DEFAULT TEXT') {
   return str.toUpperCase();
 }
-
+console.log(
+  'Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.'
+);
 console.log(defUpperStr(userObj.firstName));
 console.log(defUpperStr());
+console.log('==========');
 
 /*
  * Завдання 4. evenFn(n) повертає парні числа 1..n через for.
@@ -44,6 +54,9 @@ console.log(defUpperStr());
 // TODO: evenFn
 function evenFn(n) {
   let result = [];
+  if (typeof n !== 'number' || n < 0) {
+    return result;
+  }
 
   for (let i = 1; i <= n; i++) {
     if (i % 2 === 0) {
@@ -53,7 +66,11 @@ function evenFn(n) {
 
   return result;
 }
+console.log('Завдання 4. evenFn(n) повертає парні числа 1..n через for');
 console.log(evenFn(10));
+console.log(evenFn(-10));
+console.log(evenFn('test'));
+console.log('==========');
 
 /*
  * Завдання 5. weekFn(n) використовує switch для числових цілих днів 1..7.
@@ -65,25 +82,25 @@ function weekFn(n) {
   let day;
   switch (n) {
     case 1:
-      day = 'Monday';
+      day = 'Понеділок';
       break;
     case 2:
-      day = 'Tuesday';
+      day = 'Вівторок';
       break;
     case 3:
-      day = 'Wednesday';
+      day = 'Середа';
       break;
     case 4:
-      day = 'Thursday';
+      day = 'Четвер';
       break;
     case 5:
-      day = 'Friday';
+      day = 'П’ятниця';
       break;
     case 6:
-      day = 'Saturday';
+      day = 'Субота';
       break;
     case 7:
-      day = 'Sunday';
+      day = 'Неділя';
       break;
 
     default:
@@ -92,8 +109,14 @@ function weekFn(n) {
   }
   return day;
 }
-
-console.log(weekFn(8));
+console.log(
+  'Завдання 5. weekFn(n) використовує switch для числових цілих днів 1..7.'
+);
+console.log(weekFn(7));
+console.log(weekFn(9));
+console.log(weekFn('2'));
+console.log(weekFn(0.5));
+console.log('==========');
 
 /*
  * Завдання 6. ageClassification(n) використовує читабельний if/else.
@@ -123,7 +146,15 @@ function ageClassification(age) {
   return classification;
 }
 
+console.log(
+  'Завдання 6. ageClassification(n) використовує читабельний if/else.'
+);
+console.log(ageClassification(0));
+console.log(ageClassification(24));
 console.log(ageClassification(24.01));
+console.log(ageClassification(122));
+console.log(ageClassification(122.01));
+console.log('==========');
 
 /*
  * Контрольні приклади. Кожна перевірка має надрукувати true:
@@ -142,6 +173,9 @@ console.log(ageClassification(24.01));
 function oddFn(n) {
   let result = [];
   let i = 0;
+  if (typeof n !== 'number' || n < 0) {
+    return result;
+  }
   while (i <= n) {
     if (i % 2 != 0) {
       result.push(i);
@@ -151,7 +185,11 @@ function oddFn(n) {
   return result;
 }
 
+console.log('Завдання 7. oddFn(n) повертає непарні числа 1..n через while.');
 console.log(oddFn(12));
+console.log(oddFn(-12));
+console.log(oddFn('test'));
+console.log('==========');
 
 /*
  * Завдання 8. mainFunc(a, b, cb) перевіряє тип cb; якщо це не функція,
@@ -181,7 +219,9 @@ function cbRandom(a, b) {
   return Math.floor(Math.random() * (b - a + 1) + a);
 }
 
+console.log('Завдання 8. mainFunc(a, b, cb)');
 mainFunc(2, 5, cbPow);
 mainFunc(2, 5, cbAdd);
 mainFunc(2, 5, cbRandom);
 mainFunc(2, 5, null);
+console.log('==========');
