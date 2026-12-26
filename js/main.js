@@ -1,104 +1,151 @@
-//-----------------
-// Part 1
-console.log('Part 1 - prefix and postfix increments and decrements');
+console.log('Домашнє завдання 15');
 
-let num1 = 10;
+/*
+ * Завдання 1. Створити userObj з полями firstName, lastName та age.
+ * Перевірка: console.log(userObj)
+ */
 
-console.log(`Initial number: ${num1}`);
-console.log(`Prefix increment: ${++num1}`);
-console.log(`Prefix decrement: ${--num1}`);
+// TODO: userObj
+const userObj = {
+  firstName: 'Bob',
+  lastName: 'White',
+  age: 30,
+};
+console.log(userObj);
 
-console.log(`Postfix increment initial state: ${num1++}`);
-console.log(`Postfix increment: ${num1}`);
+/*
+ * Завдання 2. Додати userObj.fullName(), що повертає ім'я та прізвище через пробіл.
+ * Очікувано: userObj.fullName() === 'John Smith'
+ */
 
-console.log(`Postfix decrement initial state: ${num1--}`);
-console.log(`Postfix decrement: ${num1}`);
-//-----------------
-
-// Part 2
-console.log('--------');
-console.log('Part 2 - compound assignment operators');
-
-let num2 = 20;
-
-console.log(`Initial number: ${num2}`);
-console.log(`Addition assignment: ${(num2 += 5)}`);
-console.log(`Subtraction assignment: ${(num2 -= 10)}`);
-console.log(`Multiplication assignment: ${(num2 *= 2)}`);
-console.log(`Division assignment: ${(num2 /= 10)}`);
-console.log(`Remainder assignment: ${(num2 %= 3)}`);
-//-----------------
-
-// Part 3
-console.log('--------');
-console.log('Part 3 - Math');
-
-let pi = Math.PI;
-let num3 = 89.279;
-
-console.log(`PI: ${pi}`);
-console.log(`Round 89.279: ${Math.round(num3)}`);
-console.log(`Exponentation 3 ** 5: ${Math.pow(3, 5)}`);
-console.log(
-  `Random integer between 0 and 10: ${Math.floor(Math.random() * 11)}`
-);
-//-----------------
-
-// Part 4
-console.log('--------');
-console.log('Part 4 - String normalization');
-
-let str1 = ' Test string ';
-
-console.log(`Initial String: ${str1}`);
-console.log(`Trimmed String: ${str1.trim()}`);
-console.log(`Index of substring: ${str1.indexOf('string')}`);
-console.log(`Replaced string: ${str1.replaceAll('Test', 'new')}`);
-console.log(`Does it contain the string Bob: ${str1.includes('Bob')}`);
-
-//-----------------
-
-// Part 5
-console.log('--------');
-console.log('Part 5 - Logic operators');
-let numOne = 0;
-let numTwo = 10;
-
-function comparisonFirst(numOne, numTwo) {
-  return numOne || numTwo;
+function fullName(userObj) {
+  return userObj.firstName + ' ' + userObj.lastName;
 }
-function comparisonSecond(numOne, numTwo) {
-  return numOne ?? numTwo;
+
+console.log(fullName(userObj));
+
+/*
+ * Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.
+ * Без аргументу повертається 'DEFAULT TEXT'. Не використовувати if.
+ */
+
+function defUpperStr(str = 'DEFAULT TEXT') {
+  return str.toUpperCase();
 }
-console.log(`Initial values are ${numOne} and ${numTwo}`);
-console.log(`Comparison 0 || 10: ${comparisonFirst(numOne, numTwo)}`);
-console.log(`Comparison 0 ?? 10: ${comparisonSecond(numOne, numTwo)}`);
-//-----------------
 
-// Part 6
-console.log('--------');
-console.log('Part 6 - Functions');
+console.log(defUpperStr(userObj.firstName));
+console.log(defUpperStr());
 
-function getRandomInt(min, max) {
-  let result = Math.random() * (max - min + 1) + min;
-  result = Math.floor(result);
+/*
+ * Завдання 4. evenFn(n) повертає парні числа 1..n через for.
+ * Для від'ємного або нечислового n повертається [].
+ * Очікувано: evenFn(10) → [2, 4, 6, 8, 10]
+ */
+
+// TODO: evenFn
+function evenFn(n) {
+  let result = [];
+
+  for (let i = 1; i <= n; i++) {
+    if (i % 2 === 0) {
+      result.push(i);
+    }
+  }
+
   return result;
 }
-console.log(`Random integer: ${getRandomInt(40, 50)}`);
+console.log(evenFn(10));
 
-function greetByName(msg, name) {
-  let result = msg + ', ' + name;
-  return result;
-}
-console.log(`Greeting: ${greetByName('Hi', 'John')}`);
+/*
+ * Завдання 5. weekFn(n) використовує switch для числових цілих днів 1..7.
+ * Для дробу, рядка або числа поза межами повертається null.
+ */
 
-function sumBigIntegers(numStr1, numStr2) {
-  let result;
-  let bigInt1 = BigInt(numStr1);
-  let bigInt2 = BigInt(numStr2);
-  result = bigInt1 + bigInt2;
-  return result;
+// TODO: weekFn
+function weekFn(n) {
+  let day;
+  switch (n) {
+    case 1:
+      day = 'Monday';
+      break;
+    case 2:
+      day = 'Tuesday';
+      break;
+    case 3:
+      day = 'Wednesday';
+      break;
+    case 4:
+      day = 'Thursday';
+      break;
+    case 5:
+      day = 'Friday';
+      break;
+    case 6:
+      day = 'Saturday';
+      break;
+    case 7:
+      day = 'Sunday';
+      break;
+
+    default:
+      day = null;
+      break;
+  }
+  return day;
 }
-console.log(
-  `Big Integer: ${sumBigIntegers('9007199254740991', '9007199254740991')}`
-);
+
+console.log(weekFn(8));
+
+/*
+ * Завдання 6. ageClassification(n) використовує читабельний if/else.
+ * < 0 → null; 0..24 → 'Дитинство'; >24..44 → 'Молодість';
+ * >44..65 → 'Зрілість'; >65..75 → 'Старість'; >75..90 → 'Довголіття';
+ * >90..122 → 'Рекорд'; >122 → null.
+ * Вкладені тернарні вирази не є вимогою.
+ */
+
+function ageClassification(age) {
+  let classification;
+  if (age >= 0 && age <= 24) {
+    classification = 'Дитинство';
+  } else if (age > 24 && age <= 44) {
+    classification = 'Молодість';
+  } else if (age > 44 && age <= 65) {
+    classification = 'Зрілість';
+  } else if (age > 65 && age <= 75) {
+    classification = 'Старість';
+  } else if (age > 75 && age <= 90) {
+    classification = 'Довголіття';
+  } else if (age > 90 && age <= 122) {
+    classification = 'Рекорд';
+  } else {
+    classification = null;
+  }
+  return classification;
+}
+
+console.log(ageClassification(123));
+
+/*
+ * Контрольні приклади. Кожна перевірка має надрукувати true:
+ * ageClassification(0) === 'Дитинство'
+ * ageClassification(24) === 'Дитинство'
+ * ageClassification(24.01) === 'Молодість'
+ * ageClassification(122) === 'Рекорд'
+ * ageClassification(122.01) === null
+ */
+
+/*
+ * Завдання 7. oddFn(n) повертає непарні числа 1..n через while.
+ * Для від'ємного або нечислового n повертається [].
+ */
+
+// TODO: oddFn
+
+/*
+ * Завдання 8. mainFunc(a, b, cb) перевіряє тип cb; якщо це не функція,
+ * повертає false, інакше повертає cb(a, b). Додати cbRandom, cbPow, cbAdd.
+ * Приклади: mainFunc(2, 5, cbPow) → 32; mainFunc(2, 5, cbAdd) → 7.
+ */
+
+// TODO: callbacks
