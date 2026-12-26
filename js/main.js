@@ -7,9 +7,12 @@ console.log('Домашнє завдання 15');
 
 // TODO: userObj
 const userObj = {
-  firstName: 'Bob',
-  lastName: 'White',
+  firstName: 'John',
+  lastName: 'Smith',
   age: 30,
+  fullName: function () {
+    return this.firstName + ' ' + this.lastName;
+  },
 };
 console.log(userObj);
 
@@ -18,11 +21,7 @@ console.log(userObj);
  * Очікувано: userObj.fullName() === 'John Smith'
  */
 
-function fullName(userObj) {
-  return userObj.firstName + ' ' + userObj.lastName;
-}
-
-console.log(fullName(userObj));
+console.log(userObj.fullName());
 
 /*
  * Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.
