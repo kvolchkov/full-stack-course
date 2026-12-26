@@ -124,7 +124,7 @@ function ageClassification(age) {
   return classification;
 }
 
-console.log(ageClassification(123));
+console.log(ageClassification(24.01));
 
 /*
  * Контрольні приклади. Кожна перевірка має надрукувати true:
@@ -140,7 +140,19 @@ console.log(ageClassification(123));
  * Для від'ємного або нечислового n повертається [].
  */
 
-// TODO: oddFn
+function oddFn(n) {
+  let result = [];
+  let i = 0;
+  while (i <= n) {
+    if (i % 2 != 0) {
+      result.push(i);
+    }
+    i++;
+  }
+  return result;
+}
+
+console.log(oddFn(12));
 
 /*
  * Завдання 8. mainFunc(a, b, cb) перевіряє тип cb; якщо це не функція,
@@ -149,3 +161,28 @@ console.log(ageClassification(123));
  */
 
 // TODO: callbacks
+
+function mainFunc(a, b, cb) {
+  if (typeof cb === 'function') {
+    let result = cb(a, b);
+    console.log(result);
+    return result;
+  } else {
+    return false;
+  }
+}
+
+function cbPow(a, b) {
+  return a ** b;
+}
+function cbAdd(a, b) {
+  return a + b;
+}
+function cbRandom(a, b) {
+  return Math.floor(Math.random() * (b - a + 1) + a);
+}
+
+mainFunc(2, 5, cbPow);
+mainFunc(2, 5, cbAdd);
+mainFunc(2, 5, cbRandom);
+mainFunc(2, 5, null);
