@@ -1,13 +1,15 @@
-# Home-Work 14
+# Home-Work 15
 
-## Goal:
+## Goal
 
 Using Javascript:
 
-- Learn the Math
-- Work with String methods
+- JS functions
+- JS conditions
+- JS loops
+- JS callbacks
 
-## Technologies used:
+## Technologies used
 
 - JavaScript
 
@@ -19,59 +21,51 @@ To run the script, use the following command:
 node js/main.js
 ```
 
-## Explanations
-
-In Part 5, I compared 0 and 10, using two logical operators:
-
-- `||`
-- `??`
-
-The `||` is logical `OR`. The `??` is logical nullish coalescing.
-
-In the first example, `0 || 10` the outcome is 10. The `||` checks first and second variables for `truthy` and `falsy` and returns the `truthy` value. `0` is considered as `falsy` because it is logical `FALSE` value, and `10` is considered as `truthy`.
-
-In the second example, `0 ?? 10` the outcome is 0. The `??` considers the `0` as existing `falsy` value. Consequently, `??` returns the first value from these two. It does not return the second value because the first one is not `null` or `undefined`.
-
-## Outcome:
+## Outcome
 
 ```bash
-Part 1 - prefix and postfix increments and decrements
-Initial number: 10
-Prefix increment: 11
-Prefix decrement: 10
-Postfix increment initial state: 10
-Postfix increment: 11
-Postfix decrement initial state: 11
-Postfix decrement: 10
---------
-Part 2 - compound assignment operators
-Initial number: 20
-Addition assignment: 25
-Subtraction assignment: 15
-Multiplication assignment: 30
-Division assignment: 3
-Remainder assignment: 0
---------
-Part 3 - Math
-PI: 3.141592653589793
-Round 89.279: 89
-Exponentation 3 ** 5: 243
-Random integer between 0 and 10: 6
---------
-Part 4 - String normalization
-Initial String:  Test string
-Trimmed String: Test string
-Index of substring: 6
-Replaced string:  new string
-Does it contain the string Bob: false
---------
-Part 5 - Logic operators
-Initial values are 0 and 10
-Comparison 0 || 10: 10
-Comparison 0 ?? 10: 0
---------
-Part 6 - Functions
-Random integer: 44
-Greeting: Hi, John
-Big Integer: 18014398509481982
+Домашнє завдання 15
+Завдання 1. Створити userObj з полями firstName, lastName та age.
+{
+  firstName: 'John',
+  lastName: 'Smith',
+  age: 30,
+  fullName: [Function: fullName]
+}
+==========
+Завдання 2. Додати userObj.fullName(), що повертає ім'я та прізвище через пробіл.
+John Smith
+==========
+Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.
+JOHN
+DEFAULT TEXT
+==========
+Завдання 4. evenFn(n) повертає парні числа 1..n через for
+[ 2, 4, 6, 8, 10 ]
+[]
+[]
+==========
+Завдання 5. weekFn(n) використовує switch для числових цілих днів 1..7.
+Неділя
+null
+null
+null
+==========
+Завдання 6. ageClassification(n) використовує читабельний if/else.
+Дитинство
+Дитинство
+Молодість
+Рекорд
+null
+==========
+Завдання 7. oddFn(n) повертає непарні числа 1..n через while.
+[ 1, 3, 5, 7, 9, 11 ]
+[]
+[]
+==========
+Завдання 8. mainFunc(a, b, cb)
+32
+7
+3
+==========
 ```
