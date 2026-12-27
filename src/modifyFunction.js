@@ -3,7 +3,9 @@ function originalFunction(num) {
 }
 
 function modifyFunction(originalFunc, multiplier) {
-  // TODO: повернути нову функцію, що масштабує результат originalFunc
+  return function (valueForOriginalFunction) {
+    return originalFunc(valueForOriginalFunction) * multiplier;
+  };
 }
 
 export { originalFunction, modifyFunction };
