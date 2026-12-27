@@ -225,12 +225,3 @@ mainFunc(2, 5, cbAdd);
 mainFunc(2, 5, cbRandom);
 mainFunc(2, 5, null);
 console.log('==========');
-
-function add(a) {
-  return function (b) {
-    return a + b;
-  };
-}
-
-var addToOne = add(1);
-console.log(addToOne(2)); // Виведе 3
