@@ -6,7 +6,11 @@ function createCounter(start = 0) {
 }
 
 function recursiveSum(n) {
-  // TODO: базовий випадок n === 0 і крок до нього
+  if (n === 0) {
+    return 0;
+  }
+
+  return n + recursiveSum(n - 1);
 }
 
 export { createCounter, recursiveSum };
