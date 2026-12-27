@@ -1,5 +1,8 @@
 function createCounter(start = 0) {
-  // TODO: створити замикання, яке збільшує й повертає незалежний стан
+  let count = start;
+  return function () {
+    return (count += 1);
+  };
 }
 
 function recursiveSum(n) {

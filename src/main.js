@@ -7,4 +7,5 @@ console.log(curriedAdd(1)(2)(3));
 console.log(curriedDomain('https')('example')('com'));
 console.log(modifyFunction(originalFunction, 3)(4));
 console.log(createCounter(0)());
+console.log(createCounter(10)());
 console.log(recursiveSum(5));
