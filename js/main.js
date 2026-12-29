@@ -54,7 +54,7 @@ console.log('==========');
 // TODO: evenFn
 function evenFn(n) {
   let result = [];
-  if (typeof n !== 'number' || n < 0) {
+  if (typeof n !== 'number' || n < 0 || !Number.isFinite(n)) {
     return result;
   }
 
@@ -68,6 +68,7 @@ function evenFn(n) {
 }
 console.log('Завдання 4. evenFn(n) повертає парні числа 1..n через for');
 console.log(evenFn(10));
+console.log(evenFn(15));
 console.log(evenFn(-10));
 console.log(evenFn('test'));
 console.log('==========');
@@ -173,7 +174,7 @@ console.log('==========');
 function oddFn(n) {
   let result = [];
   let i = 0;
-  if (typeof n !== 'number' || n < 0) {
+  if (typeof n !== 'number' || n < 0 || !Number.isFinite(n)) {
     return result;
   }
   while (i <= n) {
@@ -186,8 +187,8 @@ function oddFn(n) {
 }
 
 console.log('Завдання 7. oddFn(n) повертає непарні числа 1..n через while.');
-console.log(oddFn(12));
-console.log(oddFn(-12));
+console.log(oddFn(10));
+console.log(oddFn(15));
 console.log(oddFn('test'));
 console.log('==========');
 
