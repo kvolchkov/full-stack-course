@@ -129,7 +129,9 @@ console.log('==========');
 
 function ageClassification(age) {
   let classification;
-  if (age >= 0 && age <= 24) {
+  if (typeof age !== 'number') {
+    classification = null;
+  } else if (age >= 0 && age <= 24) {
     classification = 'Дитинство';
   } else if (age > 24 && age <= 44) {
     classification = 'Молодість';
@@ -152,6 +154,7 @@ console.log(
 );
 console.log(ageClassification(0));
 console.log(ageClassification(24));
+console.log(ageClassification('24'));
 console.log(ageClassification(24.01));
 console.log(ageClassification(122));
 console.log(ageClassification(122.01));
