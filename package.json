@@ -1,7 +1,9 @@
 {
   "type": "module",
-  "scripts": { "dev": "vite" },
+  "scripts": {
+    "dev": "vite"
+  },
   "devDependencies": {
-    "vite": "^8.4.6"
+    "vite": "^8.2.0"
   }
 }
