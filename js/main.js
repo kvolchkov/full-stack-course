@@ -35,8 +35,8 @@ console.log('==========');
  * Без аргументу повертається 'DEFAULT TEXT'. Не використовувати if.
  */
 
-function defUpperStr(str = 'DEFAULT TEXT') {
-  return str.toUpperCase();
+function defUpperStr(str) {
+  return (str ?? 'DEFAULT TEXT').toUpperCase();
 }
 console.log(
   'Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.'
@@ -54,7 +54,7 @@ console.log('==========');
 // TODO: evenFn
 function evenFn(n) {
   let result = [];
-  if (typeof n !== 'number' || n < 0) {
+  if (typeof n !== 'number' || n < 0 || !Number.isFinite(n)) {
     return result;
   }
 
@@ -68,6 +68,7 @@ function evenFn(n) {
 }
 console.log('Завдання 4. evenFn(n) повертає парні числа 1..n через for');
 console.log(evenFn(10));
+console.log(evenFn(15));
 console.log(evenFn(-10));
 console.log(evenFn('test'));
 console.log('==========');
@@ -128,7 +129,9 @@ console.log('==========');
 
 function ageClassification(age) {
   let classification;
-  if (age >= 0 && age <= 24) {
+  if (typeof age !== 'number') {
+    classification = null;
+  } else if (age >= 0 && age <= 24) {
     classification = 'Дитинство';
   } else if (age > 24 && age <= 44) {
     classification = 'Молодість';
@@ -151,6 +154,7 @@ console.log(
 );
 console.log(ageClassification(0));
 console.log(ageClassification(24));
+console.log(ageClassification('24'));
 console.log(ageClassification(24.01));
 console.log(ageClassification(122));
 console.log(ageClassification(122.01));
@@ -173,7 +177,7 @@ console.log('==========');
 function oddFn(n) {
   let result = [];
   let i = 0;
-  if (typeof n !== 'number' || n < 0) {
+  if (typeof n !== 'number' || n < 0 || !Number.isFinite(n)) {
     return result;
   }
   while (i <= n) {
@@ -186,8 +190,8 @@ function oddFn(n) {
 }
 
 console.log('Завдання 7. oddFn(n) повертає непарні числа 1..n через while.');
-console.log(oddFn(12));
-console.log(oddFn(-12));
+console.log(oddFn(10));
+console.log(oddFn(15));
 console.log(oddFn('test'));
 console.log('==========');
 
@@ -223,5 +227,5 @@ console.log('Завдання 8. mainFunc(a, b, cb)');
 mainFunc(2, 5, cbPow);
 mainFunc(2, 5, cbAdd);
 mainFunc(2, 5, cbRandom);
-mainFunc(2, 5, null);
+console.log(mainFunc(2, 5, null));
 console.log('==========');
