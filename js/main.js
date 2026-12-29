@@ -227,5 +227,5 @@ console.log('Завдання 8. mainFunc(a, b, cb)');
 mainFunc(2, 5, cbPow);
 mainFunc(2, 5, cbAdd);
 mainFunc(2, 5, cbRandom);
-mainFunc(2, 5, null);
+console.log(mainFunc(2, 5, null));
 console.log('==========');
