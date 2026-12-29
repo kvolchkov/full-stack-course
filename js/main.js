@@ -35,8 +35,8 @@ console.log('==========');
  * Без аргументу повертається 'DEFAULT TEXT'. Не використовувати if.
  */
 
-function defUpperStr(str = 'DEFAULT TEXT') {
-  return str.toUpperCase();
+function defUpperStr(str) {
+  return (str ?? 'DEFAULT TEXT').toUpperCase();
 }
 console.log(
   'Завдання 3. defUpperStr(str) повертає рядок у верхньому регістрі.'
