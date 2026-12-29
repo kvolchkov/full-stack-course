@@ -27,7 +27,7 @@ yarn install
 To run the script, use the following command:
 
 ```bash
-npx --yes corepack@latest yarn dev
+yarn dev
 ```
 
 ## Outcome
